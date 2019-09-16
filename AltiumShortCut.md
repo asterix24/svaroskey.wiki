@@ -1,0 +1,3 @@
+- _Move Selection_: *ms*
+- _Arrange selection_: *tor*
+- 
