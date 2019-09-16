@@ -1,3 +1,3 @@
-- _Move Selection_: *ms*
-- _Arrange selection_: *tor*
+- _Move Selection_: **ms**
+- _Arrange selection_: **tor**
 - 
