@@ -15,4 +15,4 @@ Alternative map with altium shortcut.
 
 - _Move Selection_: **ms**
 - _Arrange selection_: **tor**
-- 
+- _Line Selection_: **ls**
