@@ -8,9 +8,12 @@ Alternative map with altium shortcut.
 |---| ---| ---| ---| ---| ---|
 | 4| -| -| -| -| -|
 | 3| -| del| -| -| -|
-| 2| ALT | ms| ag| zo| pm|
-| 1| -| -| -| -| -|
+| 2| ALT | ms| tor|pm | tga|
+| 1| -| sl| si| tgh| tgr|
 | 0| -| -| -| -| -|
+
+|X1|X2|X3|X4|X5|X6|
+|-|-|-|-|-|-|
 
 
 - _Move Selection_: **ms**
