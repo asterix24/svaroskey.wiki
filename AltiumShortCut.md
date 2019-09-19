@@ -15,4 +15,11 @@ Alternative map with altium shortcut.
 
 - _Move Selection_: **ms**
 - _Arrange selection_: **tor**
-- _Line Selection_: **ls**
+- _Line Selection_: **sl**
+- _Select Inside_: **si**
+- _Zoom Board_: **zb**
+- _Poligon manager_: **tgm**
+- _Repoor all_: **tga**
+- _Repoor selected_: **tgr**
+- _Shelve All_: **tgh**
+- _Run design check_: **tdr**
